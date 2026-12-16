@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Dt as e,at as t,t as n,tt as r,z as i}from"#entry";var a=Object.assign(n({props:{align:{type:String,default:`center`}},methods:{alignment(){switch(this.align){case`center`:return`text-center`;case`right`:return`text-right`;case`left`:return`text-left`;default:return`text-center`}}}},[[`render`,function(n,a,o,s,c,l){return r(),i(`div`,{class:e([`text-3xl xl:text-4xl font-semibold`,l.alignment()])},[t(n.$slots,`default`)],2)}]]),{__name:`SectionHeader`});export{a as t};

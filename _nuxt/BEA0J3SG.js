@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{H as e,b as t,ft as n,n as r,t as i,tt as a,z as o}from"#entry";import s from"./DC-R0Or_.js";var c={},l={class:`flex items-center pt-4`},u=i(c,[[`render`,function(i,c){return a(),o(`div`,l,[e(r,null,{default:n(()=>[e(s,{mode:`contact_us`,text:(i._.provides[t]||i.$route).query.text,source:(i._.provides[t]||i.$route).query.event_source,onClose:c[0]||=e=>i.showModal=!1},null,8,[`text`,`source`])]),_:1})])}]]);export{u as default};
